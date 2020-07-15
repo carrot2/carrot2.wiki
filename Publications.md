@@ -5,7 +5,8 @@ the internals of how these algorithms work).
 
 ### Awards
 
+* In 2004 Carrot2 was awarded a special prize for research tools in the
+finals of the EASA competition.
+
 ![Carrot2 EASA competition award](img/carrot2-easa-award.jpg)
 
-In 2004 Carrot2 was awarded a special prize for research tools in the
-finals of the EASA competition.
