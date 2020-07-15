@@ -1,11 +1,7 @@
 [[Home]]
 
-[[Motivation]]
+[[Publications]]
 
-[[API Overview]]
-* [[Class Diagram|HPPC-Class-Diagram]]
-* [[Scatter Or Hash]]
-
-[[Examples]]
+[[Archival Releases]]
 
 [[FAQ]]
