@@ -83,3 +83,60 @@ Proceedings of the First International Atlantic Web Intelligence Conference, Mad
 | [Publisher](https://link.springer.com/chapter/10.1007/3-540-44831-4_25)
 
 
+### Theses
+
+* Mateusz Matela. 
+(in Polish)
+Metody wizualizacji dla zmieniających się w czasie zbiorów danych o strukturze hierarchicznej
+(Visualization of hierarchical data structures changing in time).
+Master thesis, Poznań University of Technology, Poznań, Poland, 2010.
+| [PDF](pdf/matela-2010-foamtree.pdf)
+
+* Urszula Krukar. 
+Design and Implementation of a Text Processing Application in the Eclipse Rich Client Framework.
+Master thesis, Poznań University of Technology, Poznań, Poland, 2008.
+| [PDF](pdf/krukar-2008-rcp.pdf)
+
+* Dawid Weiss.
+Descriptive Clustering as a Method for Exploring Text Collections.
+PhD thesis, Poznań University of Technology, Poznań, Poland, 2006.
+| [PDF](http://www.cs.put.poznan.pl/dweiss/site/publications/download/dweiss-phd-thesis.pdf)
+
+* Stanisław Osiński.
+Dimensionality Reduction Techniques for Search Results Clustering.
+Master thesis, Department of Computer Science, The University of Sheffield, UK, 2004.
+| [PDF](pdf/osinski04-dimensionality.pdf)
+
+* Steven Schockaert.
+(in Dutch)
+Het Clusteren van Zoekresultaten met behulp van Vaagmieren 
+(Clustering of Search Results using Fuzzy Ants).
+Master thesis, University of Ghent, 2004.
+| [PDF](schockaert-2004-vaagmieren.pdf)
+
+* Ngo Chi Lang.
+A tolerance rough set approach to clustering web search results.
+Master thesis, Faculty of Mathematics, Informatics and Mechanics, Warsaw University, 2004.
+| [PDF](pdf/chi-lang-ngo-2004.pdf)
+
+* Laust Rud Jensen.
+A reuse repository with automated synonym support and cluster generation.
+Master thesis, Department of Computer Science at the Faculty of Science, University of Aarhus, Denmark, 2004.
+| [PDF](pdf/rud-2004-reuse-support-system.pdf)
+
+* Stanisław Osiński.
+An Algorithm for Clustering of Web Search Results.
+Master thesis, Department of Computing Science, Poznań University of Technology, 2003.
+| [PDF](pdf/osinski-2003-lingo.pdf)
+
+* Paweł Kowalik.
+(in Polish) Wspomaganie tworzenia analizatorów stron wyników z internetowych systemów wyszukujących
+(Automated support for search engine wrapper induction).
+Master thesis, Department of Computing Science, Poznań University of Technology, 2003.
+| [PDF](pdf/kowalik-2003-wrapit.pdf)
+
+* Michał Wróblewski.
+A Hierarchical WWW Pages Clustering Algorithm Based on the Vector Space Model.
+Master thesis, Department of Computing Science, Poznań University of Technology, 2003.
+| [PDF](pdf/wroblewski-2003-ahc.pdf)
+
