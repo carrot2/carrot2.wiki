@@ -39,7 +39,7 @@ other text analytics packages (like [Lingo4G](https://carrotsearch.com/lingo4g/)
 
 ### Can I use Carrot2 in a commercial project?
 
-Yes. Carrot2 is licensed under Apache Software License and uses
+Yes. Carrot2 is licensed under permissive BSD License and uses
 dependencies with compatible licenses so it can be used in commercial
 projects without any limitations.
 
